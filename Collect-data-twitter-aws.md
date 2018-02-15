@@ -1,14 +1,5 @@
 # Workflow in AWS
 
-## The endpoint where can be used in the frontend
-1. Navigate to Services -> API Gateway
-2. Select get7days
-3. Select Stages in the left panel
-4. Select prod 
-5. Copy the Invoke URL: https://xyz.com/prod
-6. Try run `curl https://xyz.com/prod/7days`
-7. It should work
-
 ## Deploy the stack
 1. Login to the account
 2. Navigate to Services -> CloudFormation
@@ -19,6 +10,15 @@
 7. Next
 8. Give a CloudFormation Role with Admin permission [check here how to](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/using-iam-servicerole.html)
 9. Complete and Deploy. This should be no error if the Role has enough permissions
+
+## The endpoint where can be used in the frontend
+1. Navigate to Services -> API Gateway
+2. Select get7days
+3. Select Stages in the left panel
+4. Select prod 
+5. Copy the Invoke URL: https://xyz.com/prod
+6. Try run `curl https://xyz.com/prod/7days`
+7. It should work
 
 ## Create a Firehose to store all the raw data
 1. Navigate to Services -> Kinesis -> Create delivery stream
